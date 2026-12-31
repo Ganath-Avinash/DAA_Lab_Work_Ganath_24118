@@ -1,107 +1,29 @@
-# 📊 Design and Analysis of Algorithms (DAA)
+# Design and Analysis of Algorithms lab
 
-## 📌 Repository Overview
+**Classic algorithms in C, week by week, each with a written report.**
 
-This repository contains implementations of fundamental **Design and Analysis of Algorithms (DAA)** concepts learned during my academic coursework.
+| Week | Topic | Programs |
+|---|---|---|
+| 1 | Warm-up | Sums, factorial, matrix transpose |
+| 2 | Simple sorting and heaps | Bubble, bucket, insertion and selection sort; max heap and min heap |
+| 3 | Graph search | Breadth-first, depth-first |
+| 4 | Divide and conquer | Merge sort, quick sort |
+| 5 | Balanced trees | AVL tree, red-black tree |
+| 6 | Choosing a pivot | Quick sort with different pivots, quickselect |
+| 7 | Greedy scheduling | Job sequencing with deadlines |
+| 8 | Greedy coding | Huffman coding |
 
-It includes various algorithm design techniques, problem-solving approaches, and performance analysis.
+Each week's folder holds the C code and a PDF report with the questions, code and output.
 
----
+## Run one
 
-## 🎓 Info
+```bash
+gcc Week-8/C_File/Huffman_C.c -o huffman
+./huffman
+```
 
-- 📚 Course: Design and Analysis of Algorithms  
+All 22 programs compile with GCC.
 
----
+The course project, an online batch scheduler, is in [BatchSched](https://github.com/Ganath-Avinash/BatchSched).
 
-## 🚀 Topics Covered in DAA
-
-### 🔹 Algorithm Analysis
-- Time Complexity
-- Space Complexity
-- Asymptotic Notations (Big-O, Big-Ω, Big-Θ)
-- Best, Average & Worst Case Analysis
-
-### 🔹 Divide and Conquer
-- Merge Sort
-- Quick Sort
-- Binary Search
-
-### 🔹 Greedy Algorithms
-- Activity Selection
-- Job Sequencing with Deadlines
-- Huffman Coding
-- Fractional Knapsack
-
-### 🔹 Dynamic Programming
-- 0/1 Knapsack
-- Matrix Chain Multiplication
-- Longest Common Subsequence
-- Fibonacci (DP Approach)
-
-### 🔹 Graph Algorithms
-- BFS (Breadth First Search)
-- DFS (Depth First Search)
-- Dijkstra’s Algorithm
-- Prim’s Algorithm
-- Kruskal’s Algorithm
-- Topological Sorting
-
-### 🔹 Backtracking
-- N-Queens Problem
-- Subset Generation
-
-### 🔹 Other Concepts
-- Recursion
-- Sorting Algorithms
-- Searching Algorithms
-
----
-Each folder contains:
-- Source Code
-- Sample Input/Output
-- Algorithm Explanation (if documented)
-
----
-
-## 🧠 Learnings & Skills Gained
-
-- Strong understanding of algorithm design strategies
-- Ability to analyze time and space complexity
-- Improved problem-solving and optimization thinking
-- Hands-on implementation of classical algorithms
-- Understanding trade-offs between different approaches
-
----
-
-## 🛠 Technologies Used
-
-- C 
-- Pseudocode Design
-
----
-
-## 📈 Outcome
-
-This repository demonstrates my ability to:
-
-- Apply theoretical algorithm concepts in practical coding
-- Analyze computational efficiency
-- Choose optimal solutions based on constraints
-- Solve real-world computational problems
-
----
-
-## 🔗 Future Enhancements
-
-- Advanced Graph Algorithms
-- Network Flow Algorithms
-- Approximation Algorithms
-- Competitive Programming Problems
-- Visualization of Algorithms
-
----
-
-### ⭐ If you find this useful, feel free to star the repository!
-
-
+Coursework by [Ganath Avinash](https://github.com/Ganath-Avinash), B.Tech Computer Science, Amrita Vishwa Vidyapeetham, Chennai.
